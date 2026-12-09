@@ -50,7 +50,7 @@ Backend-specific details: [backend/README.md](backend/README.md)
 | Fonts    | Cormorant Garamond · Syne · JetBrains Mono       |
 | Backend  | FastAPI, SQLAlchemy, Alembic, pgvector           |
 | Auth     | JWT (bcrypt), role-based access control          |
-| AI       | RAG pipeline with configurable embeddings        |
+| AI       | LangChain RAG pipeline · OpenAI `gpt-4o-mini` (answers) · `text-embedding-3-small` (embeddings) · pgvector similarity search |
 
 ---
 
@@ -65,7 +65,7 @@ Backend-specific details: [backend/README.md](backend/README.md)
 ### Knowledge Base
 
 - Upload PDF documents into the workspace library
-- Documents are chunked and embedded automatically
+- Documents are split into overlapping chunks (1,000 characters, 200 overlap) and embedded automatically
 - Supports large document collections
 
 ### Natural Language Q&A
